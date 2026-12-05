@@ -37,7 +37,6 @@ Ever wondered what fishing looks like from the *other* side of the water? **Catc
 ├── assets/
 │   ├── sprites/        # Hand-drawn rod animations, bobber, humans, fish, seaweed & UI
 │   ├── shaders/        # Custom GLSL shaders for waves, sand dunes & swaying seaweed
-│   └── audio/          # Underwater ambience, background music & fishing SFX
 ├── scenes/
 │   ├── main.tscn       # Core 3D underwater world, shaders, 3D line/bobber & UI CanvasLayer
 │   └── arka_plan_balik.tscn # Reusable procedural background fish scene
