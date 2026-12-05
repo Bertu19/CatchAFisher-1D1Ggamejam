@@ -1,0 +1,12 @@
+.godot/
+
+builds/
+export/
+web_build/
+*.exe
+*.pck
+*.wasm
+*.zip
+
+.DS_Store
+Thumbs.db
