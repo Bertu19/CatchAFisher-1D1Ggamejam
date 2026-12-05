@@ -1,0 +1,34 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796044542
+ahtapot.png::CompressedTexture2D::4018082676146989464::1796031152::1796031152::1::::<><><>0<>0<>2ff50e7bd16078907eab55b5fd37bf92<>res://.godot/imported/ahtapot.png-48ad1ce9256e53af38e40ee179f3cd81.ctex::
+arka_plan_balik.tscn::PackedScene::4815209206255060829::1796034438::0::1::::<><><>0<>0<><>::uid://boosjvffwyfsv::::res://Balik.png<>uid://da5dhml38xqb2::::res://balik_ai.gd<>uid://dh5dss58k03uw::::res://palyaco-baligi.png<>uid://bxinh8h1nmofg::::res://ahtapot.png
+Balik.png::CompressedTexture2D::3399075872169233037::1795951836::1795951850::1::::<><><>0<>0<>31604d64e2b5366209a712e173b7cf61<>res://.godot/imported/Balik.png-849aceacc7f4324ed92516076307aa0a.s3tc.ctex::
+balik_ai.gd::GDScript::7221388683826993925::1795954022::0::1::::<>Sprite3D<><>0<>0<><>::
+balon.png::CompressedTexture2D::5599331697783621445::1795964883::1796028599::1::::<><><>0<>0<>389a0b3ba8a31bf26b061ecce3c09195<>res://.godot/imported/balon.png-b5deec0c8d572da0feb07483db47c2a5.s3tc.ctex::
+baloncuk.png::CompressedTexture2D::3095164489604126922::1795950534::1795950538::1::::<><><>0<>0<>e9a206e91bf93d41a7c8eeed50e9e1e5<>res://.godot/imported/baloncuk.png-ec93afce713f1d6b107def43e3130c8e.s3tc.ctex::
+baslik_logo.png::CompressedTexture2D::3981829135981261687::1795961111::1795961111::1::::<><><>0<>0<>7595591c8d866454eeb51750bfefac96<>res://.godot/imported/baslik_logo.png-7836936e14776ba0d3154e95754dacf9.ctex::
+direk.png::CompressedTexture2D::7380604053909335855::1795949148::1795949180::1::::<><><>0<>0<>66c3be8135d3c7a95b3d6d5ff51edfff<>res://.godot/imported/direk.png-295d8c0fbc158386195e371c90c85b15.s3tc.ctex::
+exit_button.png::CompressedTexture2D::4073253484768378505::1795962227::1795962227::1::::<><><>0<>0<>156f34e98140bde26ec647d1133534c1<>res://.godot/imported/exit_button.png-ea11afea608b89b5d872389e6f09d874.ctex::
+export_presets.cfg::TextFile::-1::1796038946::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::9082582332954809308::1795939131::1795939135::1::::<><><>0<>0<>856475c570a97888928ddf498b0c8626<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+insan1.png::CompressedTexture2D::2814911976525114618::1795944056::1795943574::1::::<><><>0<>0<>09dbacfbf213d3b3f06987af37f4624a<>res://.godot/imported/insan1.png-ff81606b17dd7637cdd082f605880725.ctex::
+insan2.png::CompressedTexture2D::3525286449142251782::1796030696::1796030696::1::::<><><>0<>0<>78d5c840d4bd9c83c68f1a885dec601c<>res://.godot/imported/insan2.png-7ca516c4c82995d7b2727d77eb6b0bf2.ctex::
+insan3.png::CompressedTexture2D::1827274506000792851::1796033342::1796033342::1::::<><><>0<>0<>56a346247d9d6bd2b0543bebafadf69e<>res://.godot/imported/insan3.png-a114a07f83460222ad2c4de74ae79b75.ctex::
+iskele.png::CompressedTexture2D::2010264166908743894::1795948952::1795948958::1::::<><><>0<>0<>e5cc99d911ade411287f2501aa8ef381<>res://.godot/imported/iskele.png-cff1636c5056b9254be6801e16f37d48.s3tc.ctex::
+kum_tepe.gdshader::Shader::1901733212732546013::1796028712::0::1::::<><><>0<>0<><>::
+l_exit_button (2).png::CompressedTexture2D::8971688329666474556::1795962642::1795962642::1::::<><><>0<>0<>7749425078cfa188228d9ee47fdf7f89<>res://.godot/imported/l_exit_button (2).png-05520b8277bf088a134fba3614efc4b4.ctex::
+l_play_button (1).png::CompressedTexture2D::4934433624308298293::1795962642::1795962642::1::::<><><>0<>0<>f1b190e1a56d462991092b5e9626a59a<>res://.godot/imported/l_play_button (1).png-abcd7ca39283f1657d31918a8195693f.ctex::
+main.gd::GDScript::1092040759573922797::1796038279::0::1::::<>Node3D<><>0<>0<><>::
+main.tscn::PackedScene::9131868205636552993::1796038279::0::1::::<><><>0<>0<><>::uid://ps80tbhlgec0::::res://main.gd<>uid://bgdtgoqbt1xws::::res://insan1.png<>uid://ola87cjhaq5s::::res://yuzgec-normal.png<>uid://b10u310yi2wpb::::res://yuzgec-cek.png<>uid://caur16xllgvpl::::res://arka_plan_balik.tscn<>uid://bqhw7nnsjni8m::::res://insan2.png<>uid://bl52isbo8aoma::::res://yuzgec-at.png<>uid://1be7dox4ubq6::::res://insan3.png<>uid://cl1mf7j2kfww0::::res://balon.png<>uid://3v100icl7mje::::res://iskele.png<>uid://dyfanm5jrvm3f::::res://play_button.png<>uid://cckjnvnrdn862::::res://l_play_button (1).png<>uid://ddfhp83q1xdrj::::res://direk.png<>uid://bybd5iuc4mhlh::::res://exit_button.png<>uid://blaigtsuckueb::::res://su_dalga.gdshader<>uid://bkdk53oflts2e::::res://baloncuk.png<>uid://bwy3e5um4jgyx::::res://baslik_logo.png<>uid://d027np102iiam::::res://l_exit_button (2).png<>uid://2dhjeabhufxl::::res://kum_tepe.gdshader<>uid://cgw44of1ckddb::::res://yosun_dalga.gdshader<>uid://dax0jv0ipupvs::::res://yosun1.png
+palyaco-baligi.png::CompressedTexture2D::7712730577714093750::1795953806::1795953806::1::::<><><>0<>0<>625851fe007bd913cb7788c96280b8de<>res://.godot/imported/palyaco-baligi.png-f72776611434833b1f952a354c595676.ctex::
+play_button.png::CompressedTexture2D::8854140079539953861::1795962227::1795962227::1::::<><><>0<>0<>dbe0c1a475eb38d409c884db52c5ac9e<>res://.godot/imported/play_button.png-c6659eb2fbf2022d9e670864776e465a.ctex::
+su_dalga.gdshader::Shader::3158995441078948041::1796037572::0::1::::<><><>0<>0<><>::
+yosun1.png::CompressedTexture2D::7208277878381779688::1796034152::1796034212::1::::<><><>0<>0<>4b565ea98b7bf38a414305fd459590ff<>res://.godot/imported/yosun1.png-882c125d02208898ce22439f61b68884.s3tc.ctex::
+yosun2.png::CompressedTexture2D::3868306059735725168::1796034152::1796034215::1::::<><><>0<>0<>268962e900c4b6bf29bef52043cb50e6<>res://.godot/imported/yosun2.png-b79e5a2353f466399acbc7776e323003.s3tc.ctex::
+yosun3.png::CompressedTexture2D::1369625742081489380::1796034152::1796034153::1::::<><><>0<>0<>13a52b4e907488d287e79acdf5701d1a<>res://.godot/imported/yosun3.png-dbfcda6d6c6212b3ce5a5597faff0174.ctex::
+yosun4.png::CompressedTexture2D::4673476162596342073::1796034152::1796034153::1::::<><><>0<>0<>490ae5a62da9c8bfc769b2d3d1228fd2<>res://.godot/imported/yosun4.png-5dfa58c76b66a95ff33176f56df3fea4.ctex::
+yosun5.png::CompressedTexture2D::9030257335780754925::1796034152::1796034153::1::::<><><>0<>0<>6b10fac5a58abf6808e3f438909131c4<>res://.godot/imported/yosun5.png-9c45925cfd6bf083c017a0c3b2ba22c9.ctex::
+yosun_dalga.gdshader::Shader::5241204064852495331::1796034364::0::1::::<><><>0<>0<><>::
+yuzgec-at.png::CompressedTexture2D::3222083889134502880::1796029681::1796029681::1::::<><><>0<>0<>cd79ffabc3d3f12ba962474caad48291<>res://.godot/imported/yuzgec-at.png-256f732afe2930f62bd324575f753ce9.ctex::
+yuzgec-cek.png::CompressedTexture2D::4264205809547545967::1795942731::1795942731::1::::<><><>0<>0<>f99ffa18ed4072c2acc456fff4ae3995<>res://.godot/imported/yuzgec-cek.png-b7c131094d142aedc51dab339771d1aa.ctex::
+yuzgec-normal.png::CompressedTexture2D::1005412581681078622::1795941949::1795987025::1::::<><><>0<>0<>840d60613f75e46d501c46875a2d0373<>res://.godot/imported/yuzgec-normal.png-138a9512bfff2d4770e83893ae16d87f.s3tc.ctex::

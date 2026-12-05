@@ -1,0 +1,447 @@
+[gd_scene format=3 uid="uid://d3dssgwdf751f"]
+
+[ext_resource type="Script" uid="uid://ps80tbhlgec0" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bgdtgoqbt1xws" path="res://insan1.png" id="2_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://ola87cjhaq5s" path="res://yuzgec-normal.png" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://b10u310yi2wpb" path="res://yuzgec-cek.png" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://caur16xllgvpl" path="res://arka_plan_balik.tscn" id="3_5vw27"]
+[ext_resource type="Texture2D" uid="uid://bqhw7nnsjni8m" path="res://insan2.png" id="3_074og"]
+[ext_resource type="Texture2D" uid="uid://bl52isbo8aoma" path="res://yuzgec-at.png" id="4_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://1be7dox4ubq6" path="res://insan3.png" id="4_cegan"]
+[ext_resource type="Texture2D" uid="uid://cl1mf7j2kfww0" path="res://balon.png" id="4_vivmo"]
+[ext_resource type="Texture2D" uid="uid://3v100icl7mje" path="res://iskele.png" id="5_7mycd"]
+[ext_resource type="Texture2D" uid="uid://dyfanm5jrvm3f" path="res://play_button.png" id="5_efxa6"]
+[ext_resource type="Texture2D" uid="uid://cckjnvnrdn862" path="res://l_play_button (1).png" id="5_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://ddfhp83q1xdrj" path="res://direk.png" id="6_272bh"]
+[ext_resource type="Texture2D" uid="uid://bybd5iuc4mhlh" path="res://exit_button.png" id="6_dg77c"]
+[ext_resource type="Shader" uid="uid://blaigtsuckueb" path="res://su_dalga.gdshader" id="6_getpj"]
+[ext_resource type="Texture2D" uid="uid://bkdk53oflts2e" path="res://baloncuk.png" id="7_272bh"]
+[ext_resource type="Texture2D" uid="uid://bwy3e5um4jgyx" path="res://baslik_logo.png" id="7_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://d027np102iiam" path="res://l_exit_button (2).png" id="8_w48qg"]
+[ext_resource type="Shader" uid="uid://2dhjeabhufxl" path="res://kum_tepe.gdshader" id="14_w48qg"]
+[ext_resource type="Shader" uid="uid://cgw44of1ckddb" path="res://yosun_dalga.gdshader" id="19_82xsv"]
+[ext_resource type="Texture2D" uid="uid://dax0jv0ipupvs" path="res://yosun1.png" id="20_getpj"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_17i4o"]
+render_priority = 0
+shader = ExtResource("6_getpj")
+shader_parameter/su_rengi = Color(0.2, 0.75, 0.9, 1)
+shader_parameter/saydamlik = 0.45
+shader_parameter/dalga_hizi = 0.4
+shader_parameter/dalga_yuksekligi = 0.02
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_y8wd8"]
+material = SubResource("ShaderMaterial_17i4o")
+size = Vector2(1, 1)
+subdivide_width = 64
+subdivide_depth = 64
+
+[sub_resource type="Environment" id="Environment_y8wd8"]
+background_mode = 1
+background_color = Color(0.2509804, 0.4745098, 1, 1)
+fog_enabled = true
+fog_light_color = Color(0.2509804, 0.4745098, 1, 1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2cqfq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_2cqfq")
+}],
+"loop": 1,
+"name": &"at",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_h2yge")
+}],
+"loop": 1,
+"name": &"bekle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_1bvp3")
+}],
+"loop": 1,
+"name": &"cek",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_lquwl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/YuzgecOlta:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_h2yge")]
+}
+
+[sub_resource type="Animation" id="Animation_7mycd"]
+resource_name = "new_animation"
+length = 5.0
+
+[sub_resource type="Animation" id="Animation_272bh"]
+resource_name = "olta-atma"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/YuzgecOlta:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("2_h2yge"), ExtResource("3_1bvp3")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5vw27"]
+_data = {
+&"RESET": SubResource("Animation_lquwl"),
+&"new_animation": SubResource("Animation_7mycd"),
+&"olta-atma": SubResource("Animation_272bh")
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5vw27"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.40379867, 0.7891874, 0.9787573, 1)
+albedo_texture = ExtResource("7_272bh")
+billboard_mode = 2
+
+[sub_resource type="QuadMesh" id="QuadMesh_7mycd"]
+material = SubResource("StandardMaterial3D_5vw27")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ycdy4"]
+render_priority = 0
+shader = ExtResource("14_w48qg")
+shader_parameter/kum_rengi = Color(0.93, 0.78, 0.52, 1)
+shader_parameter/golge_rengi = Color(0.76, 0.58, 0.35, 1)
+shader_parameter/tepe_yuksekligi = 1.0
+shader_parameter/tepe_sikligi = 0.5
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_yr8pr"]
+material = SubResource("ShaderMaterial_ycdy4")
+size = Vector2(500, 500)
+subdivide_width = 60
+subdivide_depth = 60
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ryguw"]
+material = SubResource("ShaderMaterial_ycdy4")
+size = Vector2(50, 500)
+subdivide_width = 60
+subdivide_depth = 60
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yr8pr"]
+shading_mode = 0
+albedo_color = Color(0.2760652, 0.27606523, 0.27606523, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_y8wd8"]
+material = SubResource("StandardMaterial3D_yr8pr")
+top_radius = 0.015
+bottom_radius = 0.015
+height = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yr8pr"]
+render_priority = 0
+shader = ExtResource("19_82xsv")
+shader_parameter/yosun_dokusu = ExtResource("20_getpj")
+shader_parameter/sallanma_hizi = 2.0
+shader_parameter/sallanma_miktari = 0.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ef1k"]
+shading_mode = 0
+disable_fog = true
+albedo_color = Color(0.5294118, 0.80784315, 0.92156863, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_osl7t"]
+material = SubResource("StandardMaterial3D_1ef1k")
+size = Vector2(400, 400)
+
+[node name="Main" type="Node3D" unique_id=22357066]
+script = ExtResource("1_0xm2m")
+insan_gorselleri = Array[Texture2D]([ExtResource("2_1bvp3"), ExtResource("3_074og"), ExtResource("4_cegan")])
+balik_sahnesi = ExtResource("3_5vw27")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1218726950]
+transform = Transform3D(1, 0, 0, 0, 0.81915206, -0.57357645, 0, 0.57357645, 0.81915206, 0, 0, 0)
+
+[node name="SuYuzeyi" type="MeshInstance3D" parent="." unique_id=1209429264]
+transform = Transform3D(250, 0, 0, 0, -250, -2.1855694e-05, 0, 2.1855694e-05, -250, 0, 6.853137, 0)
+mesh = SubResource("PlaneMesh_y8wd8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=409086501]
+environment = SubResource("Environment_y8wd8")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=762432697]
+
+[node name="YuzgecOlta" type="AnimatedSprite2D" parent="CanvasLayer" unique_id=1221774384]
+position = Vector2(913, 401)
+scale = Vector2(3.8359375, 3.7890627)
+sprite_frames = SubResource("SpriteFrames_2cqfq")
+animation = &"at"
+
+[node name="OltaUcuBekle" type="Marker2D" parent="CanvasLayer/YuzgecOlta" unique_id=1505550419]
+position = Vector2(-25.287172, -59.38144)
+
+[node name="OltaUcuAt" type="Marker2D" parent="CanvasLayer/YuzgecOlta" unique_id=503034251]
+position = Vector2(-38.0611, -58.853607)
+
+[node name="OltaUcuCek" type="Marker2D" parent="CanvasLayer/YuzgecOlta" unique_id=7530244]
+position = Vector2(5.2138495, -50.144325)
+
+[node name="AnaMenu" type="Control" parent="CanvasLayer" unique_id=1003887655]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 56.0
+offset_right = -1070.0
+offset_bottom = -550.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="OynaButon" type="TextureButton" parent="CanvasLayer/AnaMenu" unique_id=1085413200]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.1580002
+anchor_top = 3.6390002
+anchor_right = 6.4740005
+anchor_bottom = 5.6250005
+offset_left = -2.0040054
+offset_top = -16.838013
+offset_right = -0.012023926
+offset_bottom = 27.749985
+texture_normal = ExtResource("5_ycdy4")
+texture_hover = ExtResource("5_efxa6")
+
+[node name="CikisButon" type="TextureButton" parent="CanvasLayer/AnaMenu" unique_id=1782772022]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 3.1050003
+anchor_top = 6.8030005
+anchor_right = 6.0940003
+anchor_bottom = 8.416
+offset_left = 0.009986877
+offset_top = -29.726013
+offset_right = 14.427994
+offset_bottom = 30.527985
+texture_normal = ExtResource("6_dg77c")
+texture_hover = ExtResource("8_w48qg")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/AnaMenu" unique_id=479176663]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 380.0
+offset_top = -74.0
+offset_right = 1037.0
+offset_bottom = 560.0
+grow_horizontal = 0
+grow_vertical = 2
+texture = ExtResource("7_ycdy4")
+
+[node name="BilgiYazisi" type="Label" parent="CanvasLayer" unique_id=942783810]
+offset_left = 762.0
+offset_top = 241.0
+offset_right = 881.0
+offset_bottom = 318.0
+
+[node name="MiniOyunBar" type="ColorRect" parent="CanvasLayer" unique_id=667889179]
+anchors_preset = -1
+anchor_left = 0.37800002
+anchor_top = 0.93500006
+anchor_right = 0.684
+anchor_bottom = 0.975
+offset_left = -0.45602417
+offset_top = 0.11993408
+offset_right = 0.031982422
+offset_bottom = 0.2000122
+pivot_offset = Vector2(150, 12)
+mouse_filter = 2
+color = Color(0.050023466, 0.11803386, 0.3601614, 1)
+
+[node name="HedefBolge" type="ColorRect" parent="CanvasLayer/MiniOyunBar" unique_id=1756318634]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.312
+anchor_right = 0.56700003
+anchor_bottom = 1.0
+offset_left = -5.136009
+offset_right = -0.15101624
+mouse_filter = 2
+color = Color(0.7813716, 0.4660319, 0.03341872, 1)
+
+[node name="Imlec" type="ColorRect" parent="CanvasLayer/MiniOyunBar" unique_id=1831342020]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.09900001
+anchor_bottom = 1.0
+offset_right = 0.05299759
+mouse_filter = 2
+color = Color(0.98994666, 0.9270987, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=946854490]
+libraries/ = SubResource("AnimationLibrary_5vw27")
+
+[node name="AkvaryumNokta1" type="Marker3D" parent="." unique_id=2032183570]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.1, -0.1, -0.2)
+
+[node name="AkvaryumNokta2" type="Marker3D" parent="." unique_id=606807150]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.09, -0.1, -0.2)
+
+[node name="AkvaryumNokta3" type="Marker3D" parent="." unique_id=1706258746]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.08, -0.1, -0.2)
+
+[node name="ElCizimiIskele" type="Sprite3D" parent="." unique_id=1348298142]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, -2, 0, 2, -8.742278e-08, 0, 4, 1)
+texture_filter = 0
+texture = ExtResource("5_7mycd")
+
+[node name="IskeleDirek" type="Sprite3D" parent="." unique_id=1282705971]
+transform = Transform3D(0.7, 0, 0, 0, 3, 0, 0, 0, 1, -0.5018765, -0.12803721, -1.467)
+billboard = 2
+texture_filter = 0
+texture = ExtResource("6_272bh")
+
+[node name="IskeleDirek2" type="Sprite3D" parent="." unique_id=227555726]
+transform = Transform3D(0.7, 0, 0, 0, 3, 0, 0, 0, 1, 0.6981236, -0.12803721, -1.467)
+billboard = 2
+texture_filter = 0
+texture = ExtResource("6_272bh")
+
+[node name="Baloncuklar" type="CPUParticles3D" parent="." unique_id=1961162286]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 2, 0, -9.493974, -5)
+amount = 20
+lifetime = 6.0
+mesh = SubResource("QuadMesh_7mycd")
+emission_shape = 3
+emission_box_extents = Vector3(8, 2, 5)
+gravity = Vector3(0, 1.5, 0)
+scale_amount_min = 0.05
+scale_amount_max = 0.15
+
+[node name="KumZemini" type="MeshInstance3D" parent="." unique_id=216826061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.528689, 0)
+mesh = SubResource("PlaneMesh_yr8pr")
+
+[node name="KumZemini2" type="MeshInstance3D" parent="." unique_id=1123025570]
+transform = Transform3D(1.9106853e-15, 4.3711385e-08, -0.99999994, 0.99999994, -4.3711385e-08, 0, -4.3711385e-08, -0.99999994, -4.3711385e-08, 0, 20, 3.889)
+mesh = SubResource("PlaneMesh_ryguw")
+
+[node name="Misina3D" type="MeshInstance3D" parent="." unique_id=754230037]
+mesh = SubResource("CylinderMesh_y8wd8")
+
+[node name="Mantar3D" type="Sprite3D" parent="." unique_id=2124261042]
+pixel_size = 0.004
+billboard = 2
+texture_filter = 0
+texture = ExtResource("4_vivmo")
+
+[node name="Yosun1" type="Sprite3D" parent="." unique_id=2091960798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3717089, -0.5395415, -6.9626727)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun2" type="Sprite3D" parent="." unique_id=1582231318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0550933, -0.5395415, -10.050755)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun3" type="Sprite3D" parent="." unique_id=1832028425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6073947, -0.5395415, -7.011368)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun4" type="Sprite3D" parent="." unique_id=1252256547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.578995, -0.5395415, -4.963142)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun5" type="Sprite3D" parent="." unique_id=1019482333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.578995, -0.5395415, -26.52407)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun6" type="Sprite3D" parent="." unique_id=1799412286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.350533, -0.5395415, -26.52407)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun7" type="Sprite3D" parent="." unique_id=496099008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.350533, -0.5395415, -17.619999)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun8" type="Sprite3D" parent="." unique_id=1215508777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2584763, -0.5395415, -43.396286)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun9" type="Sprite3D" parent="." unique_id=2015308557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.925377, -0.5395415, -34.292007)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun10" type="Sprite3D" parent="." unique_id=292540951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6486073, -0.5395415, -21.16595)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun11" type="Sprite3D" parent="." unique_id=735228552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.961138, -0.5395415, -2.440471)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun12" type="Sprite3D" parent="." unique_id=862607717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.478441, -0.5395415, -13.857061)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Yosun13" type="Sprite3D" parent="." unique_id=309829839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.31053, -0.5395415, -24.19076)
+material_override = SubResource("ShaderMaterial_yr8pr")
+billboard = 2
+texture_filter = 0
+texture = ExtResource("20_getpj")
+
+[node name="Gokyuzu" type="MeshInstance3D" parent="." unique_id=1971187554]
+transform = Transform3D(-0.99999994, 8.742277e-08, 0, -8.742277e-08, -0.99999994, 0, 0, 0, 1, 0, 12, -45.025787)
+mesh = SubResource("PlaneMesh_osl7t")

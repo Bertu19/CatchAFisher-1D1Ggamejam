@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://caur16xllgvpl"]
+
+[ext_resource type="Texture2D" uid="uid://boosjvffwyfsv" path="res://Balik.png" id="1_53ap3"]
+[ext_resource type="Script" uid="uid://da5dhml38xqb2" path="res://balik_ai.gd" id="2_cqw38"]
+[ext_resource type="Texture2D" uid="uid://dh5dss58k03uw" path="res://palyaco-baligi.png" id="3_cqw38"]
+[ext_resource type="Texture2D" uid="uid://bxinh8h1nmofg" path="res://ahtapot.png" id="4_j562i"]
+
+[node name="ArkaPlanBalik" type="Node3D" unique_id=1453978825]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1611752217]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+texture_filter = 0
+texture = ExtResource("1_53ap3")
+script = ExtResource("2_cqw38")
+balik_gorselleri = Array[Texture2D]([ExtResource("1_53ap3"), ExtResource("3_cqw38"), ExtResource("4_j562i")])
