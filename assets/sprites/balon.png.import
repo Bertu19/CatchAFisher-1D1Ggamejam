@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cl1mf7j2kfww0"
-path.s3tc="res://.godot/imported/balon.png-b5deec0c8d572da0feb07483db47c2a5.s3tc.ctex"
+path.s3tc="res://.godot/imported/balon.png-20605e1f05c531eba076bad15d264a69.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://balon.png"
-dest_files=["res://.godot/imported/balon.png-b5deec0c8d572da0feb07483db47c2a5.s3tc.ctex"]
+source_file="res://assets/sprites/balon.png"
+dest_files=["res://.godot/imported/balon.png-20605e1f05c531eba076bad15d264a69.s3tc.ctex"]
 
 [params]
 

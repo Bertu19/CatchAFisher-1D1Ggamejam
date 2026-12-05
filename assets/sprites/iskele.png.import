@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://3v100icl7mje"
-path.s3tc="res://.godot/imported/iskele.png-cff1636c5056b9254be6801e16f37d48.s3tc.ctex"
+path.s3tc="res://.godot/imported/iskele.png-3b6d246975b9ec30f775e03087b6aa5a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://iskele.png"
-dest_files=["res://.godot/imported/iskele.png-cff1636c5056b9254be6801e16f37d48.s3tc.ctex"]
+source_file="res://assets/sprites/iskele.png"
+dest_files=["res://.godot/imported/iskele.png-3b6d246975b9ec30f775e03087b6aa5a.s3tc.ctex"]
 
 [params]
 

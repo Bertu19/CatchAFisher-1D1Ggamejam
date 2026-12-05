@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bwy3e5um4jgyx"
-path="res://.godot/imported/baslik_logo.png-7836936e14776ba0d3154e95754dacf9.ctex"
+path="res://.godot/imported/baslik_logo.png-b9c8748530ac12c3b7527331b01a7114.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://baslik_logo.png"
-dest_files=["res://.godot/imported/baslik_logo.png-7836936e14776ba0d3154e95754dacf9.ctex"]
+source_file="res://assets/sprites/baslik_logo.png"
+dest_files=["res://.godot/imported/baslik_logo.png-b9c8748530ac12c3b7527331b01a7114.ctex"]
 
 [params]
 

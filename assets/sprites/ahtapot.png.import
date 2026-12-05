@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxinh8h1nmofg"
-path="res://.godot/imported/ahtapot.png-48ad1ce9256e53af38e40ee179f3cd81.ctex"
+path="res://.godot/imported/ahtapot.png-eb7203ee17202ecfbcd8f733589adab3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ahtapot.png"
-dest_files=["res://.godot/imported/ahtapot.png-48ad1ce9256e53af38e40ee179f3cd81.ctex"]
+source_file="res://assets/sprites/ahtapot.png"
+dest_files=["res://.godot/imported/ahtapot.png-eb7203ee17202ecfbcd8f733589adab3.ctex"]
 
 [params]
 

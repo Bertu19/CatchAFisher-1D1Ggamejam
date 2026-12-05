@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dh5dss58k03uw"
-path="res://.godot/imported/palyaco-baligi.png-f72776611434833b1f952a354c595676.ctex"
+path="res://.godot/imported/palyaco-baligi.png-4fb0ba857d96958f0840ced5889676af.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://palyaco-baligi.png"
-dest_files=["res://.godot/imported/palyaco-baligi.png-f72776611434833b1f952a354c595676.ctex"]
+source_file="res://assets/sprites/palyaco-baligi.png"
+dest_files=["res://.godot/imported/palyaco-baligi.png-4fb0ba857d96958f0840ced5889676af.ctex"]
 
 [params]
 

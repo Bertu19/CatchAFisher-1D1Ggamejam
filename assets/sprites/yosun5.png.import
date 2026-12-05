@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1wlav7d61mxp"
-path="res://.godot/imported/yosun5.png-9c45925cfd6bf083c017a0c3b2ba22c9.ctex"
+path="res://.godot/imported/yosun5.png-531101bc811d676fdecaf86a946eaa7d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://yosun5.png"
-dest_files=["res://.godot/imported/yosun5.png-9c45925cfd6bf083c017a0c3b2ba22c9.ctex"]
+source_file="res://assets/sprites/yosun5.png"
+dest_files=["res://.godot/imported/yosun5.png-531101bc811d676fdecaf86a946eaa7d.ctex"]
 
 [params]
 

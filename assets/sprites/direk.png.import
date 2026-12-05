@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ddfhp83q1xdrj"
-path.s3tc="res://.godot/imported/direk.png-295d8c0fbc158386195e371c90c85b15.s3tc.ctex"
+path.s3tc="res://.godot/imported/direk.png-c9695fe50b02ef6b8b6ecfa63e179a04.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://direk.png"
-dest_files=["res://.godot/imported/direk.png-295d8c0fbc158386195e371c90c85b15.s3tc.ctex"]
+source_file="res://assets/sprites/direk.png"
+dest_files=["res://.godot/imported/direk.png-c9695fe50b02ef6b8b6ecfa63e179a04.s3tc.ctex"]
 
 [params]
 

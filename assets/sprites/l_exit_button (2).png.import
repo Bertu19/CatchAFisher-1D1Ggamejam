@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d027np102iiam"
-path="res://.godot/imported/l_exit_button (2).png-05520b8277bf088a134fba3614efc4b4.ctex"
+path="res://.godot/imported/l_exit_button (2).png-042e4b7630705894ca2a8ec8c1fdd0eb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://l_exit_button (2).png"
-dest_files=["res://.godot/imported/l_exit_button (2).png-05520b8277bf088a134fba3614efc4b4.ctex"]
+source_file="res://assets/sprites/l_exit_button (2).png"
+dest_files=["res://.godot/imported/l_exit_button (2).png-042e4b7630705894ca2a8ec8c1fdd0eb.ctex"]
 
 [params]
 

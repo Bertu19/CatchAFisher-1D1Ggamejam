@@ -22,11 +22,10 @@ extends Node3D
 @onready var hedef_bolge: ColorRect = $CanvasLayer/MiniOyunBar/HedefBolge
 @onready var imlec: ColorRect = $CanvasLayer/MiniOyunBar/Imlec
 
-# Akvaryum Noktaları (İnsanların Dizileceği Yerler)
+# Akvaryum Noktaları
 @onready var akvaryum_noktalari: Array[Marker3D] = [
 	$AkvaryumNokta1,
-	$AkvaryumNokta2,
-	$AkvaryumNokta3
+	$AkvaryumNokta2,$AkvaryumNokta3
 ]
 
 @export var insan_gorselleri: Array[Texture2D] = []
